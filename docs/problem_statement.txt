@@ -1,0 +1,10 @@
+Student Stress Monitoring Dataset - Problem Statement
+
+Single-table survey with demographics and Likert-scale items (1-5) capturing symptoms,
+academic context, and perceived stress type.
+
+Tasks:
+- Data cleaning: cast Likert items to INT, recode Gender, standardize target values, create age_valid flag.
+- Build composite stress score (sum of symptom/context items).
+- Analysis: class distribution (counts + %), top drivers for Distress cohort (delta ranking).
+- Advanced SQL: rank students by composite within Gender and Age band (DENSE_RANK), filters for Age 15-30.
